@@ -1,929 +1,210 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Portfolio pribadi Arafah Salsabila Rosadhi Putri, mahasiswa Teknik Informatika.">
-
-    <title>Arafah Salsabila | Portfolio</title>
-
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Bootstrap Icons -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio pribadi Arafah Salsabila Rosadhi Putri, mahasiswa Teknik Informatika.">
+  <title>Arafah Salsabila | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 </head>
-
 <body>
-
-    <!-- ================= NAVBAR ================= -->
-    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top border-bottom" id="arafah_navbar">
-
-        <div class="container">
-
-            <a class="navbar-brand fw-bold" href="#arafah_home">
-                Arafah <span class="text-primary">Portfolio</span>
-            </a>
-
-            <button class="navbar-toggler" type="button"
-                    data-bs-toggle="collapse"
-                    data-bs-target="#arafah_navbar_menu"
-                    aria-controls="arafah_navbar_menu"
-                    aria-expanded="false"
-                    aria-label="Toggle navigation">
-
-                <span class="navbar-toggler-icon"></span>
-
-            </button>
-
-            <div class="collapse navbar-collapse" id="arafah_navbar_menu">
-
-                <ul class="navbar-nav mx-auto">
-
-                    <li class="nav-item">
-                        <a class="nav-link active" href="#arafah_home">
-                            Home
-                        </a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#arafah_about">
-                            About
-                        </a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#arafah_features">
-                            Features
-                        </a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#arafah_portfolio">
-                            Portfolio
-                        </a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a class="nav-link" href="#arafah_testimonials">
-                            Testimonials
-                        </a>
-                    </li>
-
-                </ul>
-
-            </div>
-
-        </div>
-
+  <!-- NAVBAR -->
+  <header class="arafah_header">
+    <nav class="arafah_navbar">
+      <a class="arafah_brand" href="#arafah_home"><span class="arafah_brand_icon">&lt;/&gt;</span> Arafah <b>Portfolio</b></a>
+      <ul class="arafah_menu">
+        <li><a href="#arafah_home">Home</a></li>
+        <li><a href="#arafah_about">About</a></li>
+        <li><a href="#arafah_skills">Skills</a></li>
+        <li><a href="#arafah_projects">Projects</a></li>
+      </ul>
     </nav>
+  </header>
 
-
-    <!-- ================= HERO ================= -->
-    <section id="arafah_home" class="py-5">
-
-        <div class="container">
-
-            <div class="row align-items-center">
-
-                <!-- HERO TEXT -->
-                <div class="col-lg-7">
-
-                    <p class="text-secondary">
-                        Hello, I'm
-                    </p>
-
-                    <h1 class="display-5 fw-bold">
-                        Arafah Salsabila
-                        <span class="text-primary">
-                            Rosadhi Putri
-                        </span>
-                    </h1>
-
-                    <h4 class="text-secondary mt-3">
-                        Informatics Engineering Student
-                    </h4>
-
-                    <p class="mt-4">
-                        Saya mahasiswa Teknik Informatika yang tertarik
-                        mempelajari pengembangan website, desain antarmuka,
-                        dan teknologi informasi. Saya senang mencoba hal baru
-                        serta mengembangkan kemampuan melalui berbagai proyek
-                        perkuliahan.
-                    </p>
-
-                    <a href="#arafah_about" class="btn btn-primary mt-3">
-                        About Me
-                    </a>
-
-                    <a href="#arafah_contact" class="btn btn-outline-primary mt-3">
-                        Contact Me
-                    </a>
-
-                </div>
-
-                <!-- HERO IMAGE -->
-                <div class="col-lg-5 text-center mt-4 mt-lg-0">
-
-                    <img src="images/arafah_hero.png"
-                         alt="Arafah Salsabila"
-                         class="img-fluid rounded">
-
-                </div>
-
-            </div>
-
+  <main id="arafah_home">
+    <!-- HERO -->
+    <section class="arafah_hero">
+      <div class="arafah_hero_text">
+        <p class="arafah_eyebrow">Hello, I'm</p>
+        <h1>Arafah Salsabila<br><span>Rosadhi Putri</span></h1>
+        <h2>Informatics Engineering Student</h2>
+        <p class="arafah_hero_desc">Saya mahasiswa Teknik Informatika yang tertarik mempelajari pengembangan website, desain antarmuka, dan teknologi informasi. Saya senang mencoba hal baru serta mengembangkan kemampuan melalui berbagai proyek perkuliahan.</p>
+        <div class="arafah_hero_buttons">
+          <a class="arafah_button arafah_button_primary " href="#arafah_about"> <i class="bi bi-person-fill"></i> About Me</a>
+          <a class="arafah_button arafah_button_outline" href="#arafah_contact"><i class="bi bi-envelope-fill"></i> Contact Me</a>
         </div>
-
-    </section>
-        <!-- ================= ABOUT ================= -->
-    <section id="arafah_about" class="py-5">
-
-        <div class="container">
-
-            <div class="row align-items-center">
-
-                <!-- ABOUT IMAGE -->
-                <div class="col-lg-5 text-center mb-4 mb-lg-0">
-
-                    <img src="images/foto_arafah.jpeg"
-                         alt="Foto Arafah Salsabila"
-                         class="img-fluid rounded">
-
-                </div>
-
-                <!-- ABOUT TEXT -->
-                <div class="col-lg-7">
-
-                    <h2>
-                        About Me
-                    </h2>
-
-                    <h5 class="mt-3">
-                        Halo!
-                    </h5>
-
-                    <p>
-                        Saya Arafah Salsabila Rosadhi Putri, mahasiswa
-                        Program Studi Teknik Informatika di Universitas
-                        Perjuangan Tasikmalaya. Saya memiliki ketertarikan
-                        pada bidang teknologi informasi, khususnya
-                        pengembangan sistem dan website.
-                    </p>
-
-                    <p>
-                        Selama perkuliahan, saya mempelajari dasar
-                        pemrograman, pengelolaan basis data, perancangan
-                        antarmuka, serta pengembangan aplikasi. Saya juga
-                        pernah mengikuti Praktik Kerja Lapangan di Cikara
-                        Studio Tasikmalaya dengan pengalaman membantu
-                        administrasi, input data, desain web sederhana,
-                        dan desain menggunakan Figma.
-                    </p>
-
-                    <!-- ABOUT INFORMATION -->
-                    <div class="row mt-3">
-
-                        <div class="col-md-6 mb-3">
-
-                            <div class="card h-100">
-
-                                <div class="card-body">
-
-                                    <i class="bi bi-geo-alt text-primary"></i>
-
-                                    <h6 class="mt-2">
-                                        Location
-                                    </h6>
-
-                                    <p class="mb-0">
-                                        Tasikmalaya, Indonesia
-                                    </p>
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                        <div class="col-md-6 mb-3">
-
-                            <div class="card h-100">
-
-                                <div class="card-body">
-
-                                    <i class="bi bi-mortarboard text-primary"></i>
-
-                                    <h6 class="mt-2">
-                                        Education
-                                    </h6>
-
-                                    <p class="mb-0">
-                                        Universitas Perjuangan Tasikmalaya
-                                    </p>
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                        <div class="col-md-6 mb-3">
-
-                            <div class="card h-100">
-
-                                <div class="card-body">
-
-                                    <i class="bi bi-book text-primary"></i>
-
-                                    <h6 class="mt-2">
-                                        Study Program
-                                    </h6>
-
-                                    <p class="mb-0">
-                                        Teknik Informatika
-                                    </p>
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                        <div class="col-md-6 mb-3">
-
-                            <div class="card h-100">
-
-                                <div class="card-body">
-
-                                    <i class="bi bi-code-slash text-primary"></i>
-
-                                    <h6 class="mt-2">
-                                        Interest
-                                    </h6>
-
-                                    <p class="mb-0">
-                                        Web & Application Development
-                                    </p>
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
+      </div>
+      <div class="arafah_hero_art">
+          <img
+              src="images/arafah_hero.png"
+              alt="Arafah Salsabila dengan ilustrasi teknologi"
+              class="arafah_hero_image"
+          >
+      </div>
     </section>
 
-
-    <!-- ================= FEATURES ================= -->
-    <section id="arafah_features" class="py-5 bg-light">
-
-        <div class="container">
-
-            <div class="text-center mb-4">
-
-                <h2>
-                    My Features
-                </h2>
-
-                <p class="text-secondary">
-                    Beberapa bidang yang menjadi fokus pembelajaran saya.
-                </p>
-
-            </div>
-
-            <div class="row">
-
-                <!-- FEATURE 1 -->
-                <div class="col-md-4 mb-3">
-
-                    <div class="card h-100">
-
-                        <div class="card-body">
-
-                            <i class="bi bi-code-slash fs-1 text-primary"></i>
-
-                            <h5 class="card-title mt-3">
-                                Web Development
-                            </h5>
-
-                            <p class="card-text">
-                                Mempelajari dan membuat website dengan
-                                struktur yang baik serta tampilan
-                                yang mudah digunakan.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- FEATURE 2 -->
-                <div class="col-md-4 mb-3">
-
-                    <div class="card h-100">
-
-                        <div class="card-body">
-
-                            <i class="bi bi-laptop fs-1 text-success"></i>
-
-                            <h5 class="card-title mt-3">
-                                Application Development
-                            </h5>
-
-                            <p class="card-text">
-                                Mengembangkan aplikasi sederhana untuk
-                                membantu pengelolaan data dan
-                                menyelesaikan kebutuhan pengguna.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- FEATURE 3 -->
-                <div class="col-md-4 mb-3">
-
-                    <div class="card h-100">
-
-                        <div class="card-body">
-
-                            <i class="bi bi-lightbulb fs-1 text-warning"></i>
-
-                            <h5 class="card-title mt-3">
-                                Problem Solving
-                            </h5>
-
-                            <p class="card-text">
-                                Menganalisis masalah dan mencoba
-                                menerapkan solusi melalui
-                                pemrograman dan teknologi.
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- SKILLS -->
-            <div class="mt-5">
-
-                <div class="text-center mb-4">
-
-                    <h3>
-                        My Skills
-                    </h3>
-
-                    <p class="text-secondary">
-                        Beberapa teknologi dan tools yang pernah saya pelajari
-                        dan gunakan dalam kegiatan pembelajaran maupun proyek.
-                    </p>
-
-                </div>
-
-                <div class="row">
-
-                    <!-- HTML -->
-                    <div class="col-6 col-md-3 mb-3">
-
-                        <div class="card text-center h-100">
-
-                            <div class="card-body">
-
-                                <i class="bi bi-filetype-html fs-1 text-danger"></i>
-
-                                <h6 class="mt-2">
-                                    HTML
-                                </h6>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <!-- CSS -->
-                    <div class="col-6 col-md-3 mb-3">
-
-                        <div class="card text-center h-100">
-
-                            <div class="card-body">
-
-                                <i class="bi bi-filetype-css fs-1 text-primary"></i>
-
-                                <h6 class="mt-2">
-                                    CSS
-                                </h6>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <!-- JAVASCRIPT -->
-                    <div class="col-6 col-md-3 mb-3">
-
-                        <div class="card text-center h-100">
-
-                            <div class="card-body">
-
-                                <i class="bi bi-filetype-js fs-1 text-warning"></i>
-
-                                <h6 class="mt-2">
-                                    JavaScript
-                                </h6>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <!-- PHP -->
-                    <div class="col-6 col-md-3 mb-3">
-
-                        <div class="card text-center h-100">
-
-                            <div class="card-body">
-
-                                <i class="bi bi-filetype-php fs-1 text-primary"></i>
-
-                                <h6 class="mt-2">
-                                    PHP
-                                </h6>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <!-- MYSQL -->
-                    <div class="col-6 col-md-3 mb-3">
-
-                        <div class="card text-center h-100">
-
-                            <div class="card-body">
-
-                                <i class="bi bi-database fs-1 text-success"></i>
-
-                                <h6 class="mt-2">
-                                    MySQL
-                                </h6>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <!-- LARAVEL -->
-                    <div class="col-6 col-md-3 mb-3">
-
-                        <div class="card text-center h-100">
-
-                            <div class="card-body">
-
-                                <i class="bi bi-code-square fs-1 text-danger"></i>
-
-                                <h6 class="mt-2">
-                                    Laravel
-                                </h6>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <!-- FIGMA -->
-                    <div class="col-6 col-md-3 mb-3">
-
-                        <div class="card text-center h-100">
-
-                            <div class="card-body">
-
-                                <i class="bi bi-palette fs-1 text-warning"></i>
-
-                                <h6 class="mt-2">
-                                    Figma
-                                </h6>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                    <!-- PYTHON -->
-                    <div class="col-6 col-md-3 mb-3">
-
-                        <div class="card text-center h-100">
-
-                            <div class="card-body">
-
-                                <i class="bi bi-filetype-py fs-1 text-primary"></i>
-
-                                <h6 class="mt-2">
-                                    Python
-                                </h6>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
+    <!-- ABOUT -->
+    <section class="arafah_section arafah_about" id="arafah_about">
+      <div class="arafah_section_heading">
+        <p class="arafah_section_kicker">Get to know me</p>
+        <h2>About Me</h2>
+        <span></span>
+      </div>
+      <div class="arafah_about_content">
+        <div class="arafah_about_text">
+          <h3>Halo!</h3>
+          <p>Saya Arafah Salsabila Rosadhi Putri, mahasiswa Program Studi Teknik Informatika di Universitas Perjuangan Tasikmalaya. Saya memiliki ketertarikan pada bidang teknologi informasi, khususnya pengembangan sistem dan website.</p>
+          <p>Selama perkuliahan, saya mempelajari dasar pemrograman, pengelolaan basis data, perancangan antarmuka, serta pengembangan aplikasi. Saya juga pernah mengikuti Praktik Kerja Lapangan di Cikara Studio Tasikmalaya dengan pengalaman membantu administrasi, input data, desain web sederhana, dan desain menggunakan Figma.</p>
+          <div class="arafah_about_details">
+            <div class="arafah_brand_icon"><i class="bi bi-geo-alt-fill"></i><span><b>Location</b><small>Tasikmalaya, Indonesia</small></span></div>
+            <div class="arafah_brand_icon"><i class="bi bi-mortarboard-fill"></i><span><b>Education</b><small>Universitas Perjuangan Tasikmalaya</small></span></div>
+            <div class="arafah_brand_icon"><i class="bi bi-book"></i><span><b>Study Program</b><small>Teknik Informatika</small></span></div>
+          </div>
         </div>
-
+        <div class="arafah_profile_card">
+            <div class="arafah_avatar">
+                <img src="images/foto_arafah.jpeg" alt="Foto Arafah Salsabila">
+            </div>
+            <h3>Arafah Salsabila</h3>
+            <p>Informatics Engineering Student</p>
+            <small>Universitas Perjuangan Tasikmalaya</small>
+        </div>
+      </div>
     </section>
 
-    <!-- ================= PORTFOLIO ================= -->
-    <section id="arafah_portfolio" class="py-5 bg-light">
-
-        <div class="container">
-
-            <div class="text-center mb-4">
-
-                <h2>
-                    My Portfolio
-                </h2>
-
-                <p class="text-secondary">
-                    Berikut beberapa contoh proyek latihan dan tugas
-                    perkuliahan yang pernah saya kerjakan.
-                </p>
-
-            </div>
-
-            <div class="row">
-
-                <!-- PROJECT 1 -->
-                <div class="col-md-6 col-lg-4 mb-4">
-
-                    <div class="card h-100">
-
-                        <img src="images/project_asmaul_husna.png"
-                             class="card-img-top"
-                             alt="Tampilan aplikasi Asmaul Husna">
-
-                        <div class="card-body">
-
-                            <span class="badge bg-primary mb-2">
-                                JavaScript • API
-                            </span>
-
-                            <h5 class="card-title">
-                                Aplikasi Asmaul Husna
-                            </h5>
-
-                            <p class="card-text">
-                                Aplikasi web untuk menampilkan 99 Asmaul Husna,
-                                dilengkapi terjemahan dan fitur pencarian nama.
-                            </p>
-
-                            <a href="https://github.com/apaawww/aplikasi-asmaul-husna"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="btn btn-outline-primary">
-
-                                View Project
-
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <!-- PROJECT 2 -->
-                <div class="col-md-6 col-lg-4 mb-4">
-
-                    <div class="card h-100">
-
-                        <img src="images/project_rpc_matkul.png"
-                             class="card-img-top"
-                             alt="Tampilan aplikasi Info Mata Kuliah RPC">
-
-                        <div class="card-body">
-
-                            <span class="badge bg-success mb-2">
-                                Client-Server • RPC
-                            </span>
-
-                            <h5 class="card-title">
-                                Info Mata Kuliah (RPC)
-                            </h5>
-
-                            <p class="card-text">
-                                Aplikasi untuk menampilkan informasi mata kuliah
-                                seperti hari, waktu, dan ruangan melalui
-                                komunikasi client-server.
-                            </p>
-
-                            <a href="https://github.com/apaawww/rpc-matkul"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="btn btn-outline-primary">
-
-                                View Project
-
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- PROJECT 3 -->
-                <div class="col-md-6 col-lg-4 mb-4">
-
-                    <div class="card h-100">
-
-                        <img src="images/project_portfolio.png"
-                             class="card-img-top"
-                             alt="Tampilan website Personal Portfolio">
-
-                        <div class="card-body">
-
-                            <span class="badge bg-info text-dark mb-2">
-                                HTML • CSS • JavaScript
-                            </span>
-
-                            <h5 class="card-title">
-                                Personal Portfolio
-                            </h5>
-
-                            <p class="card-text">
-                                Website portofolio pribadi untuk memperkenalkan
-                                profil, menampilkan keterampilan, pengalaman,
-                                dan proyek yang telah dikerjakan.
-                            </p>
-
-                            <a href="https://apaawww.github.io/portfolio-arafah/"
-                               target="_blank"
-                               rel="noopener noreferrer"
-                               class="btn btn-outline-primary">
-
-                                View Project
-
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
+    <!-- SKILLS -->
+    <section class="arafah_section arafah_skills" id="arafah_skills">
+      <div class="arafah_section_heading">
+        <p class="arafah_section_kicker">What I have learned</p>
+        <h2>My Skills</h2>
+        <span></span>
+      </div>
+      <p class="arafah_section_intro">Beberapa teknologi dan tools yang pernah saya pelajari dan gunakan dalam kegiatan pembelajaran maupun proyek perkuliahan.</p>
+      <div class="arafah_skill_grid">
+        <div class="arafah_skill_card"><i class="devicon-html5-plain colored"></i><b>HTML</b></div>
+        <div class="arafah_skill_card"><i class="devicon-css3-plain colored"></i><b>CSS</b></div>
+        <div class="arafah_skill_card"><i class="devicon-javascript-plain colored"></i><b>JavaScript</b></div>
+        <div class="arafah_skill_card"><i class="devicon-php-plain colored"></i><b>PHP</b></div>
+        <div class="arafah_skill_card"><i class="devicon-mysql-plain colored"></i><b>MySQL</b></div>
+        <div class="arafah_skill_card"><i class="devicon-laravel-plain colored"></i><b>Laravel</b></div>
+        <div class="arafah_skill_card"><i class="devicon-figma-plain colored"></i><b>Figma</b></div>
+        <div class="arafah_skill_card"><i class="devicon-python-plain colored"></i><b>Python</b></div>
+        <div class="arafah_skill_card"><i class="devicon-java-plain colored"></i><b>Java</b></div>
+        <div class="arafah_skill_card"><i class="devicon-git-plain colored"></i><b>Git &amp; GitHub</b></div>
+      </div>
     </section>
-
-
-    <!-- ================= TESTIMONIAL ================= -->
-    <section id="arafah_testimonials" class="py-5">
-
-        <div class="container">
-
-            <div class="text-center mb-4">
-
-                <h2>
-                    Testimonials
-                </h2>
-
-                <p class="text-secondary">
-                    Kesan dan pendapat mengenai pengalaman bekerja sama.
-                </p>
-
-            </div>
-
-            <div class="row">
-
-                <!-- TESTIMONIAL 1 -->
-                <div class="col-md-6 col-lg-4 mb-3">
-
-                    <div class="card h-100">
-
-                        <div class="card-body">
-
-                            <p>
-                                “Arafah cukup teliti dalam mengerjakan tugas
-                                dan bisa diajak berdiskusi. Kalau ada bagian
-                                yang belum sesuai, dia mau menerima masukan
-                                dan memperbaikinya.”
-                            </p>
-
-                            <hr>
-
-                            <h6>
-                                Elsa
-                            </h6>
-
-                            <small class="text-secondary">
-                                Rekan Tim
-                            </small>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <!-- TESTIMONIAL 2 -->
-                <div class="col-md-6 col-lg-4 mb-3">
-
-                    <div class="card h-100">
-
-                        <div class="card-body">
-
-                            <p>
-                                “Selama mengerjakan proyek bersama, Arafah
-                                cukup bertanggung jawab dengan tugas yang
-                                diberikan. Dia juga berusaha menyelesaikan
-                                pekerjaan sesuai kesepakatan.”
-                            </p>
-
-                            <hr>
-
-                            <h6>
-                                Rendi Aditya
-                            </h6>
-
-                            <small class="text-secondary">
-                                Teman / Kolaborator
-                            </small>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-
-                <!-- TESTIMONIAL 3 -->
-                <div class="col-md-6 col-lg-4 mb-3">
-
-                    <div class="card h-100">
-
-                        <div class="card-body">
-
-                            <p>
-                                “Arafah mampu mengikuti arahan dengan baik
-                                dan cukup teliti saat mengerjakan input data
-                                maupun tugas administrasi. Dia juga mau
-                                belajar hal baru selama proses kerja.”
-                            </p>
-
-                            <hr>
-
-                            <h6>
-                                Wahyu
-                            </h6>
-
-                            <small class="text-secondary">
-                                Pembimbing
-                            </small>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= FOOTER ================= -->
-    <footer class="bg-dark text-white py-4">
-
-        <div class="container">
-
-            <div class="row">
-
-                <!-- FOOTER BRAND -->
-                <div class="col-md-6 mb-3">
-
-                    <h4>
-                        Arafah Portfolio
-                    </h4>
-
-                    <p class="text-white-50">
-                        Terus belajar, berkembang, dan berbagi
-                        melalui teknologi.
-                    </p>
-
-                </div>
-
-                <!-- CONTACT -->
-                <div class="col-md-6" id="arafah_contact">
-
-                    <h5>
-                        Contact Information
-                    </h5>
-
-                    <p class="text-white-50 mb-2">
-
-                        <i class="bi bi-envelope me-2"></i>
-
-                        <a href="mailto:arafahsalsabila05@gmail.com"
-                           class="text-white-50 text-decoration-none">
-
-                            arafahsalsabila05@gmail.com
-
-                        </a>
-
-                    </p>
-
-                    <p class="text-white-50 mb-2">
-
-                        <i class="bi bi-telephone me-2"></i>
-
-                        <a href="https://wa.me/6282116253598"
-                           class="text-white-50 text-decoration-none">
-
-                            +62 821-1625-3598
-
-                        </a>
-
-                    </p>
-
-                    <p class="text-white-50 mb-2">
-
-                        <i class="bi bi-geo-alt me-2"></i>
-
-                        Tasikmalaya, Indonesia
-
-                    </p>
-
-                    <a href="https://github.com/apaawww"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="btn btn-outline-light btn-sm">
-
-                        <i class="bi bi-github me-2"></i>
-                        GitHub
-
-                    </a>
-
-                </div>
-
-            </div>
-
-            <hr class="border-secondary">
-
-            <!-- FOOTER BOTTOM -->
-            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
-
-                <small class="text-white-50">
-                    &copy; 2026 Arafah Salsabila Portfolio.
-                    All rights reserved.
-                </small>
-
-                <a href="#arafah_home" class="text-white text-decoration-none mt-2 mt-md-0">
-                    Back to Top
-                </a>
-
-            </div>
-
-        </div>
-
-    </footer>
-
-
-    <!-- ================= BOOTSTRAP JAVASCRIPT ================= -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
+  <!-- PROJECTS -->
+  <section class="arafah_section arafah_projects" id="arafah_projects">
+      <div class="arafah_section_heading">
+          <p class="arafah_section_kicker">Things I have worked on</p>
+          <h2>My Projects</h2>
+          <span></span>
+      </div>
+
+      <p class="arafah_section_intro">
+          Berikut beberapa contoh proyek latihan dan tugas perkuliahan yang pernah saya kerjakan.
+      </p>
+
+      <div class="arafah_project_grid">
+
+          <!-- PROJECT 1: ASMAUL HUSNA -->
+          <article class="arafah_project_card">
+              <div class="arafah_project_visual">
+                  <img src="images/project_asmaul_husna.png"
+                      alt="Tampilan aplikasi Asmaul Husna">
+              </div>
+
+              <div class="arafah_project_info">
+                  <span class="arafah_project_type">JavaScript • API</span>
+                  <h3>Aplikasi Asmaul Husna</h3>
+                  <p>
+                      Aplikasi web untuk menampilkan 99 Asmaul Husna,
+                      dilengkapi terjemahan dan fitur pencarian nama.
+                  </p>
+                  <a href="https://github.com/apaawww/aplikasi-asmaul-husna"
+                    target="_blank" rel="noopener noreferrer">
+                      View Project <span>→</span>
+                  </a>
+              </div>
+          </article>
+
+          <!-- PROJECT 2: RPC MATKUL -->
+          <article class="arafah_project_card">
+              <div class="arafah_project_visual">
+                  <img src="images/project_rpc_matkul.png"
+                      alt="Tampilan aplikasi Info Mata Kuliah RPC">
+              </div>
+
+              <div class="arafah_project_info">
+                  <span class="arafah_project_type">Client-Server • RPC</span>
+                  <h3>Info Mata Kuliah (RPC)</h3>
+                  <p>
+                      Aplikasi untuk menampilkan informasi mata kuliah
+                      seperti hari, waktu, dan ruangan melalui komunikasi
+                      client-server.
+                  </p>
+                  <a href="https://github.com/apaawww/rpc-matkul"
+                    target="_blank" rel="noopener noreferrer">
+                      View Project <span>→</span>
+                  </a>
+              </div>
+          </article>
+
+          <!-- PROJECT 3: POINT OF SALE -->
+          <article class="arafah_project_card">
+              <div class="arafah_project_visual">
+                  <img src="images/project_pos.jpg"
+                      alt="Tampilan aplikasi Point of Sale">
+              </div>
+
+              <div class="arafah_project_info">
+                  <span class="arafah_project_type">Point of Sale • Web App</span>
+                  <h3>Point of Sale (POS)</h3>
+                  <p>
+                      Aplikasi Point of Sale untuk mendukung proses
+                      pencatatan transaksi dan pengelolaan penjualan.
+                  </p>
+                  <a href="https://github.com/apaawww/PointOfSales"
+                    target="_blank" rel="noopener noreferrer">
+                      View Project <span>→</span>
+                  </a>
+              </div>
+          </article>
+          <!-- PROJECT 4: PERSONAL PORTFOLIO -->
+          <article class="arafah_project_card">
+              <div class="arafah_project_visual">
+                  <img src="images/project_portfolio.png"
+                      alt="Tampilan website Personal Portfolio">
+              </div>
+
+              <div class="arafah_project_info">
+                  <span class="arafah_project_type">HTML • CSS • JavaScript</span>
+                  <h3>Personal Portfolio</h3>
+                  <p>
+                      Website portofolio pribadi untuk memperkenalkan profil,
+                      menampilkan keterampilan, pengalaman, dan proyek yang telah dikerjakan.
+                  </p>
+                  <a href="https://apaawww.github.io/portfolio-arafah/"
+                    target="_blank" rel="noopener noreferrer">
+                      View Project <span>→</span>
+                  </a>
+              </div>
+          </article>
+
+      </div>
+  </section>
+  <!-- FOOTER / CONTACT -->
+  <footer class="arafah_footer" id="arafah_contact">
+    <div class="arafah_footer_top">
+      <div><a class="arafah_footer_brand" href="#arafah_home">Arafah <b>Portfolio</b></a><p>Terus belajar, berkembang, dan berbagi melalui teknologi.</p></div>
+      <div class="arafah_contact_item"><i class="bi bi-envelope-at"></i><div><b>Email</b><a href="mailto:arafahsalsabila05@gmail.com">arafahsalsabila05@gmail.com</a></div></div>
+      <div class="arafah_contact_item"><i class="bi bi-telephone"></i><div><b>WhatsApp</b><small><a href="https://wa.me/6282116253598">+62 821-1625-3598</a></small></div></div>
+      <div class="arafah_contact_item"><i class="bi bi-geo-alt"></i><div><b>Location</b><small>Tasikmalaya, Indonesia</small></div></div>
+    </div>
+    <div class="arafah_footer_bottom"><span>© 2026 Arafah Salsabila Portfolio. All rights reserved.</span><a href="#arafah_home">Back to top ↑</a></div>
+  </footer>
+  <script src="js/script.js"></script>
 </body>
 </html>
